@@ -1,0 +1,1089 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shree Vrindavan Residency | Luxury in Mathura</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <style>
+      :root {
+        --saffron: #ff9933;
+        --deep-blue: #1e3a8a;
+        --cream: #fffbf2;
+        --transition-long: 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+      body {
+        font-family: "Poppins", sans-serif;
+        background-color: var(--cream);
+        color: var(--deep-blue);
+      }
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: "Cinzel", serif;
+      }
+
+      /* Performance Optimized Animations */
+      @keyframes ken-burns {
+        0% {
+          transform: scale(1) translate3d(0, 0, 0);
+        }
+        100% {
+          transform: scale(1.15) translate3d(0, 0, 0);
+        }
+      }
+      .animate-ken-burns {
+        animation: ken-burns 30s infinite alternate ease-in-out;
+        will-change: transform;
+      }
+
+      /* UI Utility Components */
+      .vertical-text {
+        writing-mode: vertical-lr;
+      }
+
+      .zoom-container:hover .zoom-img {
+        transform: scale(1.08);
+      }
+
+      .nav-link {
+        position: relative;
+        transition: color 0.3s ease;
+      }
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        bottom: -8px;
+        left: 0;
+        width: 0;
+        height: 1px;
+        background: var(--saffron);
+        transition: width 0.3s ease;
+      }
+      .nav-link:hover::after {
+        width: 100%;
+      }
+
+      /* Dynamic Scrolled State */
+      #navbar.scrolled {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(15px);
+        padding: 1rem 1.5rem;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      }
+      #navbar.scrolled .dynamic-text {
+        color: var(--deep-blue);
+      }
+      @keyframes spin-slow {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      .animate-spin-slow {
+        animation: spin-slow 20s linear infinite;
+      }
+    </style>
+  </head>
+
+  <body class="overflow-x-hidden">
+    <header
+      id="navbar"
+      class="fixed w-full z-[100] transition-all duration-500 py-6 px-6 md:px-16 flex justify-between items-center bg-transparent"
+    >
+      <div class="flex items-center gap-3 group cursor-pointer">
+        <div class="relative">
+          <i
+            class="fas fa-om text-saffron text-2xl group-hover:rotate-12 transition-transform duration-500"
+          ></i>
+          <div
+            class="absolute inset-0 bg-saffron/20 blur-lg rounded-full scale-0 group-hover:scale-150 transition-transform"
+          ></div>
+        </div>
+        <div class="flex flex-col">
+          <span
+            id="logo-text"
+            class="text-xl md:text-2xl font-bold tracking-tighter text-white transition-colors dynamic-text"
+            >SHREE VRINDAVAN</span
+          >
+          <span
+            class="text-[8px] tracking-[0.4em] text-saffron font-bold leading-none uppercase"
+            >Residency</span
+          >
+        </div>
+      </div>
+
+      <nav
+        id="nav-links"
+        class="hidden lg:flex gap-10 text-[10px] font-bold tracking-[0.3em]"
+      >
+        <a href="#home" class="nav-link text-white dynamic-text">HOME</a>
+        <a href="#rooms" class="nav-link text-white dynamic-text">ROOMS</a>
+        <a href="#about" class="nav-link text-white dynamic-text">ABOUT</a>
+        <a href="#amenities" class="nav-link text-white dynamic-text"
+          >AMENITIES</a
+        >
+        <a href="#contact" class="nav-link text-white dynamic-text">CONTACT</a>
+      </nav>
+
+      <div class="flex items-center gap-6">
+        <button
+          class="hidden md:block text-white dynamic-text hover:text-saffron transition-colors"
+        >
+          <i class="fas fa-search"></i>
+        </button>
+        <button
+          class="bg-saffron text-white px-8 py-3 rounded-sm text-[10px] font-bold tracking-widest uppercase hover:bg-white hover:text-blue-900 transition-all duration-300 shadow-lg shadow-saffron/20 active:scale-95"
+        >
+          Book Now
+        </button>
+      </div>
+    </header>
+
+    <section
+      id="home"
+      class="relative h-screen w-full flex items-center justify-center overflow-hidden"
+    >
+      <div
+        class="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/20 z-10"
+      ></div>
+      <div
+        class="absolute inset-0 bg-gradient-to-r from-blue-900/40 via-transparent to-transparent z-10"
+      ></div>
+
+      <img
+        src="https://plus.unsplash.com/premium_photo-1661964071015-d97428970584?q=80&w=1920&auto=format&fit=crop"
+        class="absolute inset-0 w-full h-full object-cover animate-ken-burns"
+        alt="Shree Vrindavan Entrance"
+      />
+
+      <div
+        class="absolute top-1/4 right-10 z-20 opacity-10 hidden lg:block pointer-events-none"
+      >
+        <i class="fas fa-feather-alt text-white text-[15rem] -rotate-45"></i>
+      </div>
+
+      <div class="relative z-20 text-center px-6 mt-10 max-w-5xl">
+        <div
+          class="inline-flex items-center gap-3 px-4 py-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-full mb-8 transform transition hover:scale-105"
+        >
+          <span class="w-2 h-2 rounded-full bg-saffron animate-pulse"></span>
+          <p class="text-white text-[9px] font-bold tracking-[0.4em] uppercase">
+            The Pinnacle of Spiritual Luxury
+          </p>
+        </div>
+
+        <h1
+          class="text-6xl md:text-[8.5rem] text-white font-bold leading-[0.85] mb-8 drop-shadow-2xl"
+        >
+          <span class="block opacity-95 tracking-tighter">Experience</span>
+          <span
+            class="text-saffron italic font-serif font-light md:-mt-4 block drop-shadow-lg"
+            >Divine</span
+          >
+          <span
+            class="text-3xl md:text-5xl tracking-[0.3em] font-light block mt-4 uppercase opacity-90"
+            >Comfort in Mathura</span
+          >
+        </h1>
+
+        <div class="flex flex-col items-center max-w-2xl mx-auto">
+          <p
+            class="text-white/80 text-sm md:text-lg font-light leading-relaxed mb-12 tracking-wide"
+          >
+            Where the timeless soul of the holy city meets the refined elegance
+            of modern hospitality. Steps away from the sacred Shri Krishna
+            Janmabhoomi.
+          </p>
+
+          <div class="flex flex-wrap gap-5 justify-center">
+            <button
+              class="bg-saffron text-white px-12 py-5 rounded-sm font-bold uppercase tracking-[0.2em] text-[11px] shadow-2xl hover:-translate-y-1 active:translate-y-0 transition-all duration-300"
+            >
+              Stay With Us
+            </button>
+            <button
+              class="group bg-white/10 backdrop-blur-xl text-white border border-white/30 px-12 py-5 rounded-sm font-bold uppercase tracking-[0.2em] text-[11px] hover:bg-white hover:text-blue-950 transition-all duration-500 flex items-center gap-3"
+            >
+              Virtual Tour
+              <div
+                class="w-6 h-6 rounded-full bg-saffron/20 flex items-center justify-center group-hover:bg-saffron group-hover:text-white transition-colors"
+              >
+                <i class="fas fa-play text-[8px]"></i>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-3"
+      >
+        <div
+          class="w-[1px] h-16 bg-gradient-to-b from-white to-transparent opacity-50"
+        ></div>
+        <span
+          class="text-[9px] text-white tracking-[0.5em] uppercase opacity-60 vertical-text animate-bounce"
+          >Scroll</span
+        >
+      </div>
+    </section>
+
+    <div class="max-w-6xl mx-auto px-4 -mt-16 relative z-30">
+      <div
+        class="bg-white p-8 rounded shadow-2xl flex flex-wrap lg:flex-nowrap gap-6 items-end"
+      >
+        <div class="flex-1 min-w-[150px]">
+          <label
+            class="block text-[10px] font-bold text-gray-400 tracking-widest mb-2 uppercase"
+            >Arrival Date</label
+          >
+          <input
+            type="date"
+            class="w-full border-b-2 border-gray-100 py-2 focus:border-saffron outline-none text-sm font-medium"
+          />
+        </div>
+        <div class="flex-1 min-w-[150px]">
+          <label
+            class="block text-[10px] font-bold text-gray-400 tracking-widest mb-2 uppercase"
+            >Departure Date</label
+          >
+          <input
+            type="date"
+            class="w-full border-b-2 border-gray-100 py-2 focus:border-saffron outline-none text-sm font-medium"
+          />
+        </div>
+        <div class="flex-1 min-w-[150px]">
+          <label
+            class="block text-[10px] font-bold text-gray-400 tracking-widest mb-2 uppercase"
+            >Guests</label
+          >
+          <select
+            class="w-full border-b-2 border-gray-100 py-2 focus:border-saffron outline-none text-sm font-medium appearance-none"
+          >
+            <option>02 Adults, 00 Children</option>
+            <option>01 Adult</option>
+          </select>
+        </div>
+        <button
+          class="btn-saffron text-white px-12 py-4 rounded font-bold tracking-widest uppercase text-sm"
+        >
+          Check Availability
+        </button>
+      </div>
+    </div>
+
+    <section id="about" class="py-32 bg-[#FFFBF2] overflow-hidden">
+      <div
+        class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-24 items-center"
+      >
+        <div class="relative">
+          <div
+            class="relative z-10 rounded-2xl overflow-hidden shadow-2xl group cursor-pointer"
+          >
+            <img
+              src="https://plus.unsplash.com/premium_photo-1661964071015-d97428970584?q=80&w=1920&auto=format&fit=crop"
+              class="w-full h-[600px] object-cover transition-transform duration-1000 group-hover:scale-110"
+              alt="Main Hotel View"
+            />
+            <div
+              class="absolute inset-0 bg-black/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+            >
+              <div
+                class="w-20 h-20 bg-saffron text-white rounded-full flex items-center justify-center text-xl shadow-2xl animate-pulse"
+              >
+                <i class="fas fa-play ml-1"></i>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="absolute -bottom-12 -right-12 z-20 w-64 h-80 rounded-2xl overflow-hidden border-[12px] border-[#FFFBF2] shadow-2xl hidden lg:block"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1545124445-360e68d3744a?auto=format&fit=crop&q=80&w=600"
+              class="w-full h-full object-cover"
+              alt="Peacock Garden View"
+            />
+          </div>
+
+          <div
+            class="absolute -top-10 -left-10 z-0 w-40 h-40 bg-saffron/5 rounded-full border border-saffron/20 flex items-center justify-center animate-spin-slow"
+          >
+            <p
+              class="text-[8px] text-saffron font-bold tracking-[0.3em] uppercase text-center p-4"
+            >
+              ESTD • 2026 • PREMIUM • HOSPITALITY
+            </p>
+          </div>
+        </div>
+
+        <div class="relative space-y-8">
+          <div class="space-y-4">
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-[1px] bg-saffron"></span>
+              <p
+                class="text-saffron font-bold tracking-[0.4em] text-xs uppercase"
+              >
+                Our Story
+              </p>
+            </div>
+            <h2
+              class="text-5xl md:text-6xl font-bold text-blue-950 leading-[1.1] font-serif"
+            >
+              Your Spiritual Home <br />
+              <span class="text-saffron italic font-light">In Mathura</span>
+            </h2>
+          </div>
+
+          <p class="text-gray-600 leading-loose text-lg font-light">
+            Discover a harmonious blend of spiritual tranquility and modern
+            luxury. Situated just steps away from the birthplace of Lord
+            Krishna, our residency offers the perfect sanctuary for pilgrims and
+            leisure travelers alike.
+            <br /><br />
+            We believe that hospitality is a form of devotion. Every corner of
+            our residency is designed to reflect the peace of Brij Bhoomi while
+            providing the comfort of a world-class hotel.
+          </p>
+
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 gap-10 pt-8 border-t border-gray-200"
+          >
+            <div class="flex gap-5">
+              <div
+                class="shrink-0 w-14 h-14 bg-white shadow-lg rounded-xl flex items-center justify-center text-saffron border border-gray-100"
+              >
+                <i class="fas fa-map-marked-alt text-xl"></i>
+              </div>
+              <div>
+                <h4
+                  class="font-bold text-blue-950 text-sm tracking-wide uppercase mb-1"
+                >
+                  Divine Proximity
+                </h4>
+                <p class="text-xs text-gray-400">5 Min walk to Janmabhoomi</p>
+              </div>
+            </div>
+
+            <div class="flex gap-5">
+              <div
+                class="shrink-0 w-14 h-14 bg-white shadow-lg rounded-xl flex items-center justify-center text-saffron border border-gray-100"
+              >
+                <i class="fas fa-leaf text-xl"></i>
+              </div>
+              <div>
+                <h4
+                  class="font-bold text-blue-950 text-sm tracking-wide uppercase mb-1"
+                >
+                  Satvik Dining
+                </h4>
+                <p class="text-xs text-gray-400">100% Pure Veg Kitchen</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-6">
+            <button
+              class="group text-blue-950 font-bold tracking-widest text-xs uppercase flex items-center gap-4"
+            >
+              Learn More About Us
+              <span
+                class="w-12 h-[1px] bg-blue-950 group-hover:w-20 transition-all duration-500"
+              ></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rooms" class="py-32 bg-white overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6">
+        <div
+          class="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-8"
+        >
+          <div class="space-y-4">
+            <div class="flex items-center gap-3">
+              <span class="w-8 h-[1px] bg-saffron"></span>
+              <p
+                class="text-saffron font-bold tracking-[0.4em] text-xs uppercase"
+              >
+                Private Sanctuaries
+              </p>
+            </div>
+            <h2 class="text-5xl md:text-6xl font-bold text-blue-950 font-serif">
+              Choose Your
+              <span class="text-saffron italic font-light">Perfect Stay</span>
+            </h2>
+          </div>
+          <p
+            class="text-gray-400 max-w-sm text-sm leading-relaxed font-light border-l border-gray-100 pl-6"
+          >
+            Each room is a curated blend of Vedic aesthetics and modern comfort,
+            designed for deep rest and spiritual reflection.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <div
+            class="group relative bg-[#FFFBF2] rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-700"
+          >
+            <div class="relative h-[400px] overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&q=80&w=1200"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000"
+                alt="Deluxe Room"
+              />
+              <div
+                class="absolute top-6 right-6 bg-white/90 backdrop-blur-md px-5 py-3 rounded-lg shadow-xl"
+              >
+                <p
+                  class="text-[10px] text-gray-400 font-bold tracking-widest uppercase"
+                >
+                  Per Night
+                </p>
+                <p class="text-xl font-bold text-blue-950">₹3,499</p>
+              </div>
+            </div>
+
+            <div
+              class="p-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-6"
+            >
+              <div>
+                <div class="flex gap-2 mb-3">
+                  <span
+                    class="px-3 py-1 bg-saffron/10 text-saffron text-[9px] font-bold uppercase tracking-widest rounded"
+                    >Superior</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-blue-900/5 text-blue-900 text-[9px] font-bold uppercase tracking-widest rounded"
+                    >Queen Bed</span
+                  >
+                </div>
+                <h3 class="text-3xl font-bold text-blue-950 mb-2">
+                  Deluxe Sanctuary
+                </h3>
+                <p class="text-gray-500 text-sm font-light">
+                  Spacious rooms with garden views and handcrafted teak
+                  furniture.
+                </p>
+              </div>
+              <button
+                class="shrink-0 bg-blue-950 text-white px-8 py-4 rounded-sm text-[10px] font-bold tracking-[0.2em] uppercase hover:bg-saffron transition-all duration-300"
+              >
+                Explore Suite
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="group relative bg-[#FFFBF2] rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-700"
+          >
+            <div class="relative h-[400px] overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1590490359683-658d3d23f972?auto=format&fit=crop&q=80&w=1200"
+                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000"
+                alt="Temple View Suite"
+              />
+              <div
+                class="absolute top-6 right-6 bg-white/90 backdrop-blur-md px-5 py-3 rounded-lg shadow-xl"
+              >
+                <p
+                  class="text-[10px] text-gray-400 font-bold tracking-widest uppercase"
+                >
+                  Per Night
+                </p>
+                <p class="text-xl font-bold text-blue-950">₹5,999</p>
+              </div>
+            </div>
+
+            <div
+              class="p-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-6"
+            >
+              <div>
+                <div class="flex gap-2 mb-3">
+                  <span
+                    class="px-3 py-1 bg-saffron/10 text-saffron text-[9px] font-bold uppercase tracking-widest rounded"
+                    >Premium</span
+                  >
+                  <span
+                    class="px-3 py-1 bg-blue-900/5 text-blue-900 text-[9px] font-bold uppercase tracking-widest rounded"
+                    >Panoramic View</span
+                  >
+                </div>
+                <h3 class="text-3xl font-bold text-blue-950 mb-2">
+                  Temple View Suite
+                </h3>
+                <p class="text-gray-500 text-sm font-light">
+                  Wake up to the golden sunrise over the Shri Krishna
+                  Janmabhoomi skyline.
+                </p>
+              </div>
+              <button
+                class="shrink-0 bg-blue-950 text-white px-8 py-4 rounded-sm text-[10px] font-bold tracking-[0.2em] uppercase hover:bg-saffron transition-all duration-300"
+              >
+                Explore Suite
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-20 text-center">
+          <a href="#" class="inline-flex items-center gap-6 group">
+            <span
+              class="text-[11px] font-bold tracking-[0.4em] uppercase text-blue-950 group-hover:text-saffron transition-colors"
+              >View All Accommodations</span
+            >
+            <div
+              class="w-16 h-16 rounded-full border border-gray-200 flex items-center justify-center group-hover:border-saffron group-hover:bg-saffron group-hover:text-white transition-all duration-500"
+            >
+              <i class="fas fa-arrow-right"></i>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="amenities" class="py-32 relative overflow-hidden bg-blue-950">
+      <div class="absolute top-0 left-0 w-full h-full opacity-20">
+        <div
+          class="absolute top-[-10%] left-[-5%] w-[40%] h-[60%] bg-saffron rounded-full blur-[120px]"
+        ></div>
+        <div
+          class="absolute bottom-[-10%] right-[-5%] w-[30%] h-[50%] bg-blue-400 rounded-full blur-[120px]"
+        ></div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-6 relative z-10">
+        <div class="text-center mb-24">
+          <div class="flex items-center justify-center gap-4 mb-4">
+            <div class="h-[1px] w-12 bg-saffron/50"></div>
+            <p
+              class="text-orange-500 font-bold tracking-[0.5em] text-xs uppercase"
+            >
+              Unmatched Comfort
+            </p>
+            <div class="h-[1px] w-12 bg-saffron/50"></div>
+          </div>
+          <h2 class="text-4xl md:text-6xl font-bold text-white font-serif">
+            World-Class
+            <span class="text-saffron italic font-light">Facilities</span>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
+          <div
+            class="group p-8 rounded-3xl border border-white/10 bg-white/5 backdrop-blur-md hover:bg-white/10 transition-all duration-500 hover:-translate-y-2"
+          >
+            <div
+              class="w-16 h-16 mb-8 rounded-2xl bg-gradient-to-br from-saffron to-orange-600 flex items-center justify-center shadow-lg shadow-saffron/20 group-hover:rotate-6 transition-transform"
+            >
+              <i class="fas fa-wifi text-2xl text-white"></i>
+            </div>
+            <h4
+              class="text-white font-bold tracking-widest uppercase text-sm mb-3"
+            >
+              Seamless Connectivity
+            </h4>
+            <p class="text-gray-400 text-xs leading-relaxed font-light">
+              High-speed fiber optic internet throughout the premises for your
+              digital needs.
+            </p>
+          </div>
+
+          <div
+            class="group p-8 rounded-3xl border border-white/10 bg-white/5 backdrop-blur-md hover:bg-white/10 transition-all duration-500 hover:-translate-y-2"
+          >
+            <div
+              class="w-16 h-16 mb-8 rounded-2xl bg-gradient-to-br from-saffron to-orange-600 flex items-center justify-center shadow-lg shadow-saffron/20 group-hover:rotate-6 transition-transform"
+            >
+              <i class="fas fa-utensils text-2xl text-white"></i>
+            </div>
+            <h4
+              class="text-white font-bold tracking-widest uppercase text-sm mb-3"
+            >
+              Brij Bhoj Dining
+            </h4>
+            <p class="text-gray-400 text-xs leading-relaxed font-light">
+              Experience the pure soul of Mathura through our 100% Satvik
+              vegetarian kitchen.
+            </p>
+          </div>
+
+          <div
+            class="group p-8 rounded-3xl border border-white/10 bg-white/5 backdrop-blur-md hover:bg-white/10 transition-all duration-500 hover:-translate-y-2"
+          >
+            <div
+              class="w-16 h-16 mb-8 rounded-2xl bg-gradient-to-br from-saffron to-orange-600 flex items-center justify-center shadow-lg shadow-saffron/20 group-hover:rotate-6 transition-transform"
+            >
+              <i class="fas fa-snowflake text-2xl text-white"></i>
+            </div>
+            <h4
+              class="text-white font-bold tracking-widest uppercase text-sm mb-3"
+            >
+              Climate Control
+            </h4>
+            <p class="text-gray-400 text-xs leading-relaxed font-light">
+              Advanced temperature-controlled environments to escape the Uttar
+              Pradesh heat.
+            </p>
+          </div>
+
+          <div
+            class="group p-8 rounded-3xl border border-white/10 bg-white/5 backdrop-blur-md hover:bg-white/10 transition-all duration-500 hover:-translate-y-2"
+          >
+            <div
+              class="w-16 h-16 mb-8 rounded-2xl bg-gradient-to-br from-saffron to-orange-600 flex items-center justify-center shadow-lg shadow-saffron/20 group-hover:rotate-6 transition-transform"
+            >
+              <i class="fas fa-parking text-2xl text-white"></i>
+            </div>
+            <h4
+              class="text-white font-bold tracking-widest uppercase text-sm mb-3"
+            >
+              Secure Valet
+            </h4>
+            <p class="text-gray-400 text-xs leading-relaxed font-light">
+              24/7 monitored secure parking for your peace of mind and safety.
+            </p>
+          </div>
+
+          <div
+            class="group p-8 rounded-3xl border border-white/10 bg-white/5 backdrop-blur-md hover:bg-white/10 transition-all duration-500 hover:-translate-y-2"
+          >
+            <div
+              class="w-16 h-16 mb-8 rounded-2xl bg-gradient-to-br from-saffron to-orange-600 flex items-center justify-center shadow-lg shadow-saffron/20 group-hover:rotate-6 transition-transform"
+            >
+              <i class="fas fa-concierge-bell text-2xl text-white"></i>
+            </div>
+            <h4
+              class="text-white font-bold tracking-widest uppercase text-sm mb-3"
+            >
+              Elite Concierge
+            </h4>
+            <p class="text-gray-400 text-xs leading-relaxed font-light">
+              Our Brij-trained staff is at your service 24/7 for a truly royal
+              experience.
+            </p>
+          </div>
+
+          <div
+            class="group p-8 rounded-3xl border border-white/10 bg-white/5 backdrop-blur-md hover:bg-white/10 transition-all duration-500 hover:-translate-y-2"
+          >
+            <div
+              class="w-16 h-16 mb-8 rounded-2xl bg-gradient-to-br from-saffron to-orange-600 flex items-center justify-center shadow-lg shadow-saffron/20 group-hover:rotate-6 transition-transform"
+            >
+              <i class="fas fa-shield-alt text-2xl text-white"></i>
+            </div>
+            <h4
+              class="text-white font-bold tracking-widest uppercase text-sm mb-3"
+            >
+              Safe Haven
+            </h4>
+            <p class="text-gray-400 text-xs leading-relaxed font-light">
+              State-of-the-art surveillance and 24-hour security personnel on
+              site.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="py-32 bg-[#FFFBF2]">
+      <div class="max-w-[1600px] mx-auto px-6">
+        <div class="flex flex-col items-center text-center mb-16">
+          <p
+            class="text-saffron font-bold tracking-[0.5em] text-[10px] uppercase mb-4"
+          >
+            The Residency Portfolio
+          </p>
+          <h2 class="text-5xl md:text-6xl font-bold text-blue-950 font-serif">
+            A Glimpse of
+            <span class="text-saffron italic font-light">Elegance</span>
+          </h2>
+        </div>
+
+        <div
+          class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-6 gap-4 h-auto md:h-[1200px]"
+        >
+          <div
+            class="md:col-span-2 md:row-span-3 relative group overflow-hidden rounded-xl shadow-lg"
+          >
+            <img
+              src="https://plus.unsplash.com/premium_photo-1687960116497-0dc41e1808a2?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+              alt="Luxury Suite Interior"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-black/70 to-transparent text-white opacity-0 group-hover:opacity-100 transition-opacity"
+            >
+              <p
+                class="text-[10px] uppercase tracking-widest text-saffron font-bold"
+              >
+                The Presidential Wing
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="md:col-span-2 md:row-span-2 relative group overflow-hidden rounded-xl shadow-lg"
+          >
+            <img
+              src="https://plus.unsplash.com/premium_photo-1687960116764-f3526d29dae6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+              alt="Grand Lobby"
+            />
+          </div>
+
+          <div
+            class="md:col-span-2 md:row-span-2 relative group overflow-hidden rounded-xl shadow-lg"
+          >
+            <img
+              src="https://plus.unsplash.com/premium_photo-1687960117069-567a456fe5f3?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+              alt="Satvik Fine Dining"
+            />
+          </div>
+
+          <div
+            class="md:col-span-4 md:row-span-2 relative group overflow-hidden rounded-xl shadow-lg"
+          >
+            <img
+              src="https://plus.unsplash.com/premium_photo-1682377521564-b180edfc960c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+              alt="Mathura Temple Skyline"
+            />
+            <div
+              class="absolute inset-0 flex items-center justify-center bg-black/10"
+            >
+              <span
+                class="px-6 py-2 border border-white text-white text-[10px] tracking-[0.4em] uppercase backdrop-blur-sm"
+                >The View from Suite 402</span
+              >
+            </div>
+          </div>
+
+          <div
+            class="md:col-span-2 md:row-span-2 relative group overflow-hidden rounded-xl shadow-lg"
+          >
+            <img
+              src="https://plus.unsplash.com/premium_photo-1682377521630-8ca87f643f49?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+              alt="Luxury Bathroom"
+            />
+          </div>
+
+          <div
+            class="md:col-span-2 md:row-span-1 relative group overflow-hidden rounded-xl shadow-lg"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1663192365267-bc14704f5855?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+              alt="Deluxe Room View"
+            />
+          </div>
+
+          <div
+            class="md:col-span-2 md:row-span-1 relative group overflow-hidden rounded-xl shadow-lg"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+              alt="Residency Entrance"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-32 bg-[#FFFBF2] relative overflow-hidden">
+      <div
+        class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 opacity-[0.03] pointer-events-none"
+      >
+        <i class="fas fa-om text-[40rem]"></i>
+      </div>
+
+      <div class="max-w-6xl mx-auto px-6 relative z-10">
+        <div class="text-center mb-16">
+          <p
+            class="text-saffron font-bold tracking-[0.5em] text-[10px] uppercase mb-4"
+          >
+            Voices of Devotion
+          </p>
+          <h2 class="text-4xl md:text-5xl font-bold text-blue-950 font-serif">
+            Guest
+            <span class="text-saffron italic font-light">Experiences</span>
+          </h2>
+        </div>
+
+        <div class="relative max-w-4xl mx-auto">
+          <span
+            class="absolute -top-10 -left-10 text-saffron/10 text-[12rem] font-serif leading-none"
+            >“</span
+          >
+
+          <div class="text-center space-y-8">
+            <div class="flex justify-center gap-1 text-saffron text-xs">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+
+            <blockquote
+              class="text-2xl md:text-4xl font-light text-blue-950 leading-snug font-serif italic"
+            >
+              "A truly spiritual experience. The view of the temple from my room
+              at sunrise was life-changing. The harmony of cleanliness and
+              hospitality here is simply unmatched."
+            </blockquote>
+
+            <div class="pt-6 flex flex-col items-center">
+              <div
+                class="w-16 h-16 rounded-full overflow-hidden mb-4 border-2 border-saffron/20 p-1"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150"
+                  class="w-full h-full object-cover rounded-full"
+                  alt="Guest Portrait"
+                />
+              </div>
+              <h4
+                class="font-bold text-blue-950 tracking-[0.2em] uppercase text-sm"
+              >
+                Ananya Sharma
+              </h4>
+              <div class="flex items-center gap-2 mt-2">
+                <i class="fas fa-check-circle text-saffron text-[10px]"></i>
+                <p
+                  class="text-[10px] text-gray-400 uppercase tracking-widest font-medium"
+                >
+                  Verified Pilgrim
+                </p>
+              </div>
+            </div>
+
+            <div class="flex justify-center gap-4 mt-12">
+              <button
+                class="w-12 h-[2px] bg-saffron transition-all"
+                aria-label="Slide 1"
+              ></button>
+              <button
+                class="w-12 h-[2px] bg-gray-200 hover:bg-saffron/50 transition-all"
+                aria-label="Slide 2"
+              ></button>
+              <button
+                class="w-12 h-[2px] bg-gray-200 hover:bg-saffron/50 transition-all"
+                aria-label="Slide 3"
+              ></button>
+            </div>
+          </div>
+
+          <button
+            class="absolute top-1/2 -left-20 -translate-y-1/2 w-12 h-12 rounded-full border border-gray-200 hidden lg:flex items-center justify-center text-blue-950 hover:bg-blue-950 hover:text-white transition-all"
+          >
+            <i class="fas fa-chevron-left text-xs"></i>
+          </button>
+          <button
+            class="absolute top-1/2 -right-20 -translate-y-1/2 w-12 h-12 rounded-full border border-gray-200 hidden lg:flex items-center justify-center text-blue-950 hover:bg-blue-950 hover:text-white transition-all"
+          >
+            <i class="fas fa-chevron-right text-xs"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      class="bg-[#050A15] text-white pt-32 pb-12 relative overflow-hidden"
+    >
+      <div
+        class="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-saffron/30 to-transparent"
+      ></div>
+
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-16 mb-24">
+          <div class="md:col-span-4 space-y-8">
+            <div class="space-y-2">
+              <h3 class="text-3xl font-bold tracking-tighter text-white">
+                SHREE <span class="text-saffron">VRINDAVAN</span>
+              </h3>
+              <p class="text-[10px] tracking-[0.5em] text-saffron font-bold">
+                RESIDENCY
+              </p>
+            </div>
+            <p
+              class="text-gray-400 text-sm leading-relaxed max-w-xs font-light"
+            >
+              A sanctuary where the timeless spirituality of Mathura meets the
+              refined elegance of modern luxury. Experience devotion in its
+              highest form.
+            </p>
+            <div class="flex gap-6">
+              <a
+                href="#"
+                class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-gray-400 hover:border-saffron hover:text-saffron transition-all duration-300"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-gray-400 hover:border-saffron hover:text-saffron transition-all duration-300"
+              >
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center text-gray-400 hover:border-saffron hover:text-saffron transition-all duration-300"
+              >
+                <i class="fab fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="md:col-span-2">
+            <h4
+              class="text-xs font-bold mb-10 uppercase tracking-[0.3em] text-white"
+            >
+              Explore
+            </h4>
+            <ul class="space-y-4 text-[13px] text-gray-400 font-light">
+              <li>
+                <a href="#" class="hover:text-saffron transition-colors"
+                  >Our Suites</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-saffron transition-colors"
+                  >Spiritual Tours</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-saffron transition-colors"
+                  >Satvik Dining</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-saffron transition-colors"
+                  >Gallery</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-3">
+            <h4
+              class="text-xs font-bold mb-10 uppercase tracking-[0.3em] text-white"
+            >
+              Contact
+            </h4>
+            <ul class="space-y-6 text-[13px] text-gray-400 font-light">
+              <li class="flex gap-4">
+                <i class="fas fa-map-marker-alt text-saffron mt-1"></i>
+                <span>Near Janmabhoomi, <br />Mathura, UP 281001</span>
+              </li>
+              <li class="flex gap-4">
+                <i class="fas fa-phone-alt text-saffron mt-1"></i>
+                <span>+91 98765 43210</span>
+              </li>
+              <li class="flex gap-4">
+                <i class="fas fa-envelope text-saffron mt-1"></i>
+                <span>stay@vrindavan.com</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-3">
+            <h4
+              class="text-xs font-bold mb-10 uppercase tracking-[0.3em] text-white"
+            >
+              Newsletter
+            </h4>
+            <p class="text-gray-400 text-[13px] mb-6 font-light italic">
+              Join our circle for spiritual insights and exclusive offers.
+            </p>
+            <div class="relative">
+              <input
+                type="email"
+                placeholder="Email Address"
+                class="bg-white/5 border-b border-white/20 py-4 w-full outline-none focus:border-saffron transition-colors text-sm font-light"
+              />
+              <button
+                class="absolute right-0 bottom-4 text-saffron font-bold text-xs tracking-widest hover:text-white transition-colors"
+              >
+                JOIN
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6"
+        >
+          <p
+            class="text-[9px] text-gray-600 tracking-[0.4em] uppercase text-center md:text-left"
+          >
+            © 2026 SHREE VRINDAVAN RESIDENCY. ALL RIGHTS RESERVED.
+          </p>
+          <div
+            class="flex gap-8 text-[9px] text-gray-600 tracking-[0.2em] uppercase"
+          >
+            <a href="#" class="hover:text-white transition-colors"
+              >Privacy Policy</a
+            >
+            <a href="#" class="hover:text-white transition-colors"
+              >Terms of Service</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="absolute bottom-[-50px] right-[-50px] w-64 h-64 bg-saffron/5 rounded-full blur-3xl"
+      ></div>
+    </footer>
+
+    <script>
+      // Navbar Scroll Effect
+      window.addEventListener("scroll", () => {
+        const nav = document.getElementById("navbar");
+        if (window.scrollY > 100) {
+          nav.classList.add("bg-white", "shadow-xl", "py-4");
+          nav.classList.remove("py-6");
+        } else {
+          nav.classList.remove("bg-white", "shadow-xl", "py-4");
+          nav.classList.add("py-6");
+        }
+      });
+    </script>
+
+    <script>
+      // Debounced Scroll Handler for Performance
+      let scrollTimeout;
+      window.addEventListener("scroll", function () {
+        if (scrollTimeout) return;
+
+        scrollTimeout = setTimeout(() => {
+          const nav = document.getElementById("navbar");
+          if (window.scrollY > 60) {
+            nav.classList.add("scrolled");
+          } else {
+            nav.classList.remove("scrolled");
+          }
+          scrollTimeout = null;
+        }, 10);
+      });
+    </script>
+  </body>
+</html>
